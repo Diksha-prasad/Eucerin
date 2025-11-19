@@ -1,0 +1,27 @@
+guardrails:
+  - "Fragrance-free, dye-free, sensitive-skin friendly"
+  - "Dermatologist-tested; non-comedogenic"
+  - "Barrier support: ceramides + cholesterol + fatty acids"
+  - "Eczema-prone care: avoid potential irritants; gentle pH"
+
+ingredient_playbook:
+  barrier_repair:
+    - "ceramides"
+    - "urea"
+    - "niacinamide"
+    - "glycerin"
+    - "cholesterol"
+  itch_relief:
+    - "polidocanol"
+    - "menthoxypropanediol"
+    - "oat extract"
+  pigmentation:
+    - "thiamidol"
+    - "niacinamide"
+    - "azelaic acid"
+    - "pha"
+
+comms_angles:
+  - "Visible relief in X weeks (with substantiation)"
+  - "Clinically shown to improve skin barrier"
+  - "Dermatologist endorsed proof points"

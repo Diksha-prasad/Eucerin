@@ -1,0 +1,86 @@
+# Python bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+*.pyd
+
+# Distribution / packaging
+build/
+dist/
+eggs/
+*.egg-info/
+.installed.cfg
+pip-wheel-metadata/
+wheelhouse/
+
+# Virtual environments
+env/
+venv/
+ENV/
+.venv/
+.venv/*
+env.bak/
+venv.bak/
+.Python
+.python-version
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Unit test / coverage
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+.pytest_cache/
+coverage.xml
+nosetests.xml
+*.cover
+
+# Jupyter
+.ipynb_checkpoints
+
+# Pytype / type checkers / linters
+.mypy_cache/
+.pyre/
+.pytype/
+.pyright/
+.ruff_cache/
+
+# IDEs and editors
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Django / Flask / local settings
+local_settings.py
+instance/
+*.sqlite3
+*.db
+celerybeat-schedule
+
+# Logs and runtime files
+*.log
+*.pid
+*.seed
+
+# Keys, certificates
+*.pem
+*.key
+*.crt
+*.p12
+
+# Misc
+.DS_Store
+Thumbs.db
